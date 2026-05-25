@@ -1,11 +1,26 @@
-import React from 'react'
+import Navbar from "./components/Navbar";
+import Greeting from "./components/Greeting";
+import HeroCard from "./components/HeroCard";
+import StatsSection from "./components/StatsSection";
+import EventCategories from "./components/EventCategories";
+import TodayEvents from "./components/TodayEvents";
 
-const App = () => {
+import BottomNavbar from "./components/BottomNavbar";
+
+
+
+function App() {
   return (
-    <div>
-      hello pritam
+    <div className="min-h-screen bg-[#f8f6ff]">
+      <Navbar />
+      <Greeting name="Bhavesh" />
+            <HeroCard />
+            <StatsSection />
+            <EventCategories />
+            <TodayEvents />
+                  <BottomNavbar />
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
